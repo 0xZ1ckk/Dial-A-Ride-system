@@ -1,0 +1,66 @@
+         
+SIMULATION RESULT (l-h)       
+Number of generated clients : 1006    
+Number of generated vehicles : 20    
+Number of completed trips :	145     
+Average vehicle time spent servicing over total time : 0.914154
+Average client time spent waiting : 2.046996   
+-----------------         
+SIMULATION RESULT (l-m)       
+Number of generated clients : 504    
+Number of generated vehicles : 20    
+Number of completed trips :	149     
+Average vehicle time spent servicing over total time : 0.903611
+Average client time spent waiting : 1.6519   
+-----------------         
+         
+SIMULATION RESULT (l-l)       
+Number of generated clients : 242    
+Number of generated vehicles : 20    
+Number of completed trips :	141     
+Average vehicle time spent servicing over total time : 0.862461
+Average client time spent waiting : 0.795243   
+-----------------         
+         
+SIMULATION RESULT (h-h)       
+Number of generated clients : 1051    
+Number of generated vehicles : 50    
+Number of completed trips :	381     
+Average vehicle time spent servicing over total time : 0.904501
+Average client time spent waiting : 1.475952   
+-----------------         
+SIMULATION RESULT (h-m)       
+Number of generated clients : 482    
+Number of generated vehicles : 50    
+Number of completed trips :	358     
+Average vehicle time spent servicing over total time : 0.854942
+Average client time spent waiting : 0.332955   
+-----------------         
+SIMULATION RESULT (l-l)       
+Number of generated clients : 243    
+Number of generated vehicles : 50    
+Number of completed trips :	221     
+Average vehicle time spent servicing over total time : 0.539434
+Average client time spent waiting : 0.005664   
+-----------------         
+SIMULATION RESULT (hs)       
+Number of generated clients : 517    
+Number of generated vehicles : 50    
+Number of completed trips :	476     
+Average vehicle time spent servicing over total time : 0.584009
+Average client time spent waiting : 0.005453   
+-----------------         
+SIMULATION RESULT (ms)       
+Number of generated clients : 482    
+Number of generated vehicles : 50    
+Number of completed trips :	358     
+Average vehicle time spent servicing over total time : 0.854942
+Average client time spent waiting : 0.332955   
+-----------------         
+SIMULATION RESULT (ls)       
+Number of generated clients : 517    
+Number of generated vehicles : 50    
+Number of completed trips :	146     
+Average vehicle time spent servicing over total time : 0.835031
+Average client time spent waiting : 1.502029   
+-----------------         
